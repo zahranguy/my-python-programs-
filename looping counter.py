@@ -1,14 +1,11 @@
 import time
 
 a = "*"
-b = 2
-while b == 2: 
+while len(a) <= 10: 
     print(a) 
     a = a + "*" 
 #    time.sleep(0.1)
-    if len(a) > 10:
-        b = 3
-
+# idk if this works im editing in the github thingy
 # should output
 # *
 # **
