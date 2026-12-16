@@ -20,4 +20,4 @@ while a == 1:
     a = a - 1
     if a == 0:
         print(" No bottles of beer on the wall, \n No bottles of beer. \n Go to the store, buy some more, \n 99 bottles of beer on the wall.")
-        exit
+        exit()
